@@ -21,7 +21,9 @@ Our comparative framework investigates four distinct structural approaches to th
 ### 2. Supervised NMF
 Addresses the multi-source ambiguity of blind NMF by splitting the process into learning and inference phases. Target-specific dictionaries are pre-trained on isolated stems to enforce strict acoustic profiles during mixture factorization.
 
-### 3. Deep Learning: Custom U-Net
+### 3. Deep Learning: Custom U-Net 
+<a href="https://drive.google.com/drive/folders/1xS_gySGgwMyGJlF0FV0lEC63CJSw3B_q?usp=drive_link" download>Custom U-Net</a>
+
 A convolutional encoder-decoder architecture treating the magnitude spectrogram as a 2D image. 
 * **Skip Connections:** Bypasses the bottleneck to preserve fine, high-frequency spectral details and mitigate vanishing gradients.
 * **Loss Function:** Optimized using LogL2 loss.
